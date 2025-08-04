@@ -13,7 +13,7 @@ AAAAAAAAAAAAAAAAA
     <br>
     <br>
     <h3 align="center">
-      Essa Lição foi feita na aulq da Joelma Sartori,é sobre gitHub, feito por Marcelo Oliveira de Paula.
+      Essa Lição foi feita na aula da Joelma Sartori,é sobre gitHub, feito por Marcelo Oliveira de Paula.
     </h3>
   </body>
 </html>
